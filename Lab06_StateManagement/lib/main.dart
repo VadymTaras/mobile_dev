@@ -702,7 +702,7 @@ class _CartScreenState extends State<CartScreen> {
                 child: ListView.separated(
                   itemCount: items.length,
                   padding: const EdgeInsets.all(12),
-                  separatorBuilder: (_, __) => const SizedBox(height: 8),
+                  separatorBuilder: (_, _) => const SizedBox(height: 8),
                   itemBuilder: (context, index) {
                     final item = items[index];
                     return _CartItemTile(item: item, cartManager: cartManager);
