@@ -1302,7 +1302,7 @@ class SettingsProfilePage extends StatelessWidget {
       children: [
         const Card(
           child: Padding(
-            padding: const EdgeInsets.all(16),
+            padding: EdgeInsets.all(16),
             child: Row(
               children: [
                 CircleAvatar(
@@ -1378,7 +1378,7 @@ class TelemetryHistoryScreen extends StatelessWidget {
       body: ListView.separated(
         padding: const EdgeInsets.all(16),
         itemCount: logs.length,
-        separatorBuilder: (_, __) => const Divider(),
+        separatorBuilder: (_, _) => const Divider(),
         itemBuilder: (context, index) {
           final log = logs[index];
           return ListTile(
