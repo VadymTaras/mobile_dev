@@ -45,6 +45,16 @@ flutter analyze   # No issues found!
 flutter test      # 9 тестів
 ```
 
+## Скриншоти
+
+Застосунок зібрано як Flutter web і знято в Chrome (збірка `flutter build web`, розмір вікна 420×800). Знімки екрана зроблено з реального запуску.
+
+| Початковий стан | Значення 10 та історія | Спроба зменшити 0 |
+|---|---|---|
+| ![початковий стан](docs/app-initial.png) | ![10 і історія](docs/app-history-highlight.png) | ![повідомлення](docs/app-negative-warning.png) |
+
+Повний вивід `flutter doctor -v`: [docs/flutter-doctor.txt](docs/flutter-doctor.txt). Для цільової платформи (Chrome, web) усі пункти зелені. Червоні позначки стосуються лише Android toolchain і Visual Studio: Android SDK та Windows-збірка на цьому комп'ютері не встановлені й у роботі не використовувались. Спотворений текст у рядку «Windows Version» — особливість `flutter doctor` на російськомовній Windows. Запуску на реальному пристрої не було.
+
 ## Труднощі та розв'язання
 
 - **Застарілий імпорт.** `package:flutter/material.dart` у Flutter 3.50 позначений як deprecated, через що `flutter analyze` видавав попередження. Додано залежність `material_ui`, і імпорти змінено на `package:material_ui/material_ui.dart`; після цього аналізатор чистий.

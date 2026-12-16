@@ -1,0 +1,39 @@
+[!] Flutter (Channel stable, 3.50.2, on Microsoft Windows [Version 10.0.19045.6456], locale ru-RU) [434ms]
+    • Flutter version 3.50.2 on channel stable at C:\Users\V\flutter
+    ! The flutter binary is not on your path. Consider adding C:\Users\V\flutter\bin to your path.
+    ! The dart binary is not on your path. Consider adding C:\Users\V\flutter\bin to your path.
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision 7ba05ddf9b (12 days ago), 2026-12-04 15:16:04 -0800
+    • Engine revision 243fd89367
+    • Dart version 3.14.2
+    • DevTools version 2.61.0
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, enable-record-use, enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+    • If those were intentional, you can disregard the above warnings; however it is recommended to use "git" directly to perform update checks and upgrades.
+
+[√] Windows Version (Њ ©Єа®б®дв Windows 10 Pro 64-bit, 22H2, 2009) [1 372ms]
+
+[X] Android toolchain - develop for Android devices [35ms]
+    • Android SDK at C:\
+    • Emulator version unknown
+    X cmdline-tools component is missing.
+      Try installing or updating Android Studio.
+      Alternatively, download the tools from https://developer.android.com/studio#command-line-tools-only and make sure to set the ANDROID_HOME environment variable.
+      See https://developer.android.com/studio/command-line for more details.
+
+[√] Chrome - develop for the web [14ms]
+    • Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[X] Visual Studio - develop Windows apps [12ms]
+    X Visual Studio not installed; this is necessary to develop Windows apps.
+      Download at https://visualstudio.microsoft.com/downloads/.
+      Please install the "Desktop development with C++" workload, including all of its default components
+
+[√] Connected device (3 available) [2,3s]
+    • Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.19045.6456]
+    • Chrome (web)      • chrome  • web-javascript • Google Chrome 159.0.8154.59
+    • Edge (web)        • edge    • web-javascript • Microsoft Edge 159.0.4402.55
+
+[√] Network resources [718ms]
+    • All expected network resources are available.
+
+! Doctor found issues in 3 categories.
