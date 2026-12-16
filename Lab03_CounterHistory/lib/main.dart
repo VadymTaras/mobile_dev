@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'counter_screen.dart';
+
 void main() {
   runApp(const CounterApp());
 }
@@ -15,7 +17,7 @@ class CounterApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
       ),
-      home: const Scaffold(body: Center(child: Text('Лічильник із історією'))),
+      home: const CounterScreen(),
     );
   }
 }
