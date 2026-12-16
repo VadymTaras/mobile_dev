@@ -57,16 +57,14 @@ class _CounterScreenState extends State<CounterScreen> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  FilledButton.icon(
+                  FilledButton(
                     onPressed: _controller.increment,
-                    icon: const Icon(Icons.add),
-                    label: const Text('+'),
+                    child: const Text('+'),
                   ),
                   const SizedBox(width: 12),
-                  FilledButton.tonalIcon(
+                  FilledButton.tonal(
                     onPressed: _decrement,
-                    icon: const Icon(Icons.remove),
-                    label: const Text('−'),
+                    child: const Text('−'),
                   ),
                   const SizedBox(width: 12),
                   OutlinedButton.icon(
