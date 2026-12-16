@@ -1165,7 +1165,7 @@ class _DeviceEditScreenState extends State<DeviceEditScreen> {
                 title: const Text('Мережева активність вузла'),
                 subtitle: Text(_isOnline ? 'Вузол увімкнений та опитується' : 'Вузол ізольований або вимкнений'),
                 value: _isOnline,
-                activeColor: Colors.green,
+                activeThumbColor: Colors.green,
                 onChanged: (val) {
                   setState(() {
                     _isOnline = val;
