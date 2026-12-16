@@ -1131,7 +1131,7 @@ class _DeviceEditScreenState extends State<DeviceEditScreen> {
 
               // Вибір категорії
               DropdownButtonFormField<DeviceCategory>(
-                value: _selectedCategory,
+                initialValue: _selectedCategory,
                 decoration: const InputDecoration(
                   labelText: 'Категорія обладнання',
                   prefixIcon: Icon(Icons.category_outlined),
