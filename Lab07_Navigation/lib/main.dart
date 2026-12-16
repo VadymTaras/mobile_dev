@@ -598,7 +598,7 @@ class DevicesListPage extends StatelessWidget {
                     width: 52,
                     height: 52,
                     decoration: BoxDecoration(
-                      color: device.category.color.withOpacity(0.15),
+                      color: device.category.color.withValues(alpha: 0.15),
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Icon(
@@ -772,7 +772,7 @@ class _DeviceDetailScreenState extends State<DeviceDetailScreen> {
                   children: [
                     CircleAvatar(
                       radius: 36,
-                      backgroundColor: _device.category.color.withOpacity(0.15),
+                      backgroundColor: _device.category.color.withValues(alpha: 0.15),
                       child: Icon(
                         _device.category.icon,
                         color: _device.category.color,
