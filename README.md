@@ -1,5 +1,6 @@
 # mobile_dev — практичні роботи з розробки мобільних застосунків (Flutter/Dart)
 
+- [Lab03_CounterHistory](Lab03_CounterHistory/) — Практична робота 3: Hello World у Flutter (лічильник із історією)
 - [Lab06_StateManagement](Lab06_StateManagement/) — Практична робота 6: керування станом у Flutter
 - [Lab07_Navigation](Lab07_Navigation/) — Практична робота 7: роутинг і навігація
 - [Lab08_Async](Lab08_Async/) — Практична робота 8: «Розумна теплиця» (асинхронний Dart: Future, Stream, таймаути)
